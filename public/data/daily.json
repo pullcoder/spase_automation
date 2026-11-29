@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T06:20:01.603Z",
+  "updatedAt": "2026-11-29T05:39:50.078Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-        "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+        "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Eight killed in Peruvian military helicopter crash",
-        "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-        "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Google halts 'illegal construction' of Belgian AI data centre",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-        "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Pensions and benefits services still down after 'cyber incident'",
+        "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
