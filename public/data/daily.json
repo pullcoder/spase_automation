@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:07:15.881Z",
+  "updatedAt": "2026-12-03T23:48:04.183Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Rubio warns Ukraine war risks spreading into other countries",
-        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-        "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "North Korea and China pledged closer ties in Kim's first state visit",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Canada warns some public websites may go offline after AI cyber threats",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
