@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:02:53.902Z",
+  "updatedAt": "2026-12-06T05:51:14.500Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-        "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss",
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Surfer dies in shark attack in eastern Australia",
+        "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Anthropic investor calls for global AI regulations or risk extinction",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Hits, misses and hidden gems - the games that made 2026",
+        "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
