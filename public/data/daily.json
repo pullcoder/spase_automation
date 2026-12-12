@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:43:00.116Z",
+  "updatedAt": "2026-12-12T13:42:27.547Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss",
+        "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+        "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Eritreans flee to the mountains as military call-up intensifies",
-        "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-        "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+        "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
