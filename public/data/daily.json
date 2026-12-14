@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:43:21.545Z",
+  "updatedAt": "2026-12-14T12:29:13.079Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-        "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "What we know about the deadly Serbia factory blast",
-        "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Burnham says he will call out Putin if he joins G20 via video",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-        "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Race to find survivors as dozens feared trapped in India coal mine",
+        "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "500 applications and no luck: A top student's battle to find a job in China",
-        "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
