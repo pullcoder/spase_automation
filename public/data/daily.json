@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:29:13.079Z",
+  "updatedAt": "2026-12-15T18:21:01.751Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-        "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-        "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Burnham says he will call out Putin if he joins G20 via video",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Race to find survivors as dozens feared trapped in India coal mine",
-        "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Oklahoma town reels after police force quits following violent traffic stop",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-        "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
