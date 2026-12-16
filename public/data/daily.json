@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:21:01.751Z",
+  "updatedAt": "2026-12-16T11:00:02.028Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,13 +10,13 @@
   "news": {
     "items": [
       {
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
@@ -25,18 +25,18 @@
         "source": "BBC World"
       },
       {
-        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "title": "Oklahoma town reels after police force quits following violent traffic stop",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
         "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
         "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+        "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
