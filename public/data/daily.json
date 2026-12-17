@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:00:02.028Z",
+  "updatedAt": "2026-12-17T04:41:03.042Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "G20 exposes rifts between Trump and allies on Russia",
-        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss",
+        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
