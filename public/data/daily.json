@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:53:44.367Z",
+  "updatedAt": "2026-12-20T03:41:33.387Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-        "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "US says thousands of Somali refugees could be deported",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "007 will return - James Bond game sequel revealed to be in the works",
-        "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
