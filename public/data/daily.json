@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:58:53.219Z",
+  "updatedAt": "2026-12-22T05:36:09.575Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "US braces for storm that could bring Christmas travel disruption",
-        "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Two polar bears killed in Iceland after rare sighting in country",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "I asked an AI bot to make my phone calls. Here's what happened",
-        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at_campaign=rss",
+        "title": "US passes bill to ban prediction market bets on death and war",
+        "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
