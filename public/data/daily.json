@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:49:41.906Z",
+  "updatedAt": "2026-12-24T04:54:30.372Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "SpaceX makes historic double catch of Starship rocket",
-        "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "What we know about Ukraine's new ballistic missile",
-        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Six members of Maradona's medical team guilty of contributing to his death",
-        "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Why TV prices are beating inflation",
-        "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
