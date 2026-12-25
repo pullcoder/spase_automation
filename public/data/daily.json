@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:54:30.372Z",
+  "updatedAt": "2026-12-25T04:40:59.844Z",
   "apod": {
     "error": {
       "code": "API_KEY_MISSING",
@@ -10,33 +10,33 @@
   "news": {
     "items": [
       {
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "US and China agree to extend trade truce by six months",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC Tech"
       }
     ],
